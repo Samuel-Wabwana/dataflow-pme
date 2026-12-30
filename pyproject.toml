@@ -7,7 +7,9 @@ authors = [
     { name = "Samuel Wabwana", email = "samuel.wabwana@evokay.com" }
 ]
 requires-python = ">=3.9"
-dependencies = []
+dependencies = [
+    "psycopg>=3.2.13",
+]
 
 [project.scripts]
 dataflow-pme = "dataflow_pme:main"
@@ -15,3 +17,9 @@ dataflow-pme = "dataflow_pme:main"
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+    "ruff>=0.17.8",
+]
